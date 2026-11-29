@@ -2480,3 +2480,4 @@ https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/
 https://kubernetes.io/blog/2026/10/14/tracing-kueue-admission-with-headlamp/
 https://seangoedecke.com/just-pick-the-smarter-model/
 https://simonwillison.net/2026/Nov/28/datasette-charts-pie/
+https://lucumr.pocoo.org/2026/11/28/bob/
