@@ -2478,3 +2478,4 @@ https://simonwillison.net/2026/Nov/27/datasette-mcp/
 https://dev.to/practicaldevblog/helm-tutorial-ship-kubernetes-apps-without-the-yaml-mess-4o7
 https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/
 https://kubernetes.io/blog/2026/10/14/tracing-kueue-admission-with-headlamp/
+https://seangoedecke.com/just-pick-the-smarter-model/
