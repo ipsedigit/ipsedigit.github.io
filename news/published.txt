@@ -2485,3 +2485,4 @@ https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark
 https://simonwillison.net/2026/Nov/29/lennys-podcast/
 https://dev.to/_088d9c6b7211315f6e47be/how-to-ship-5000-lines-of-reliable-code-a-day-with-a-multi-agent-architecture-3fb
 https://www.troyhunt.com/weekly-update-532/
+https://simonwillison.net/2026/Nov/29/sqlite-utils/
