@@ -2483,3 +2483,4 @@ https://simonwillison.net/2026/Nov/28/datasette-charts-pie/
 https://lucumr.pocoo.org/2026/11/28/bob/
 https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/
 https://simonwillison.net/2026/Nov/29/lennys-podcast/
+https://dev.to/_088d9c6b7211315f6e47be/how-to-ship-5000-lines-of-reliable-code-a-day-with-a-multi-agent-architecture-3fb
