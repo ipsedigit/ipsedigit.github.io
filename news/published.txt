@@ -2488,3 +2488,4 @@ https://www.troyhunt.com/weekly-update-532/
 https://simonwillison.net/2026/Nov/29/sqlite-utils/
 https://simonwillison.net/2026/Nov/28/datasette-charts/
 https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/
+https://simonwillison.net/2026/Nov/30/week-progress/
