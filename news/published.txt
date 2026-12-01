@@ -2491,3 +2491,4 @@ https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-custo
 https://simonwillison.net/2026/Nov/30/week-progress/
 https://seangoedecke.com/you-have-to-be-disagreeable-to-use-AI-well/
 https://simonwillison.net/2026/Dec/1/josh-dunsterville/
+https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/

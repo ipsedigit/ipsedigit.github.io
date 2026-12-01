@@ -1157,3 +1157,4 @@
 2026-11-30:security:security:breaking
 2026-11-30:software-engineering:architecture:deep
 2026-12-01:security:security:breaking
+2026-12-01:ai:ai:breaking
