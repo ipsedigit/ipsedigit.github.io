@@ -2490,3 +2490,4 @@ https://simonwillison.net/2026/Nov/28/datasette-charts/
 https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/
 https://simonwillison.net/2026/Nov/30/week-progress/
 https://seangoedecke.com/you-have-to-be-disagreeable-to-use-AI-well/
+https://simonwillison.net/2026/Dec/1/josh-dunsterville/
