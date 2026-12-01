@@ -2487,3 +2487,4 @@ https://dev.to/_088d9c6b7211315f6e47be/how-to-ship-5000-lines-of-reliable-code-a
 https://www.troyhunt.com/weekly-update-532/
 https://simonwillison.net/2026/Nov/29/sqlite-utils/
 https://simonwillison.net/2026/Nov/28/datasette-charts/
+https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/
