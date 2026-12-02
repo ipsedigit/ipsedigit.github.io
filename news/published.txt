@@ -2495,3 +2495,4 @@ https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-a
 http://brooker.co.za/blog/2026/11/30/correctness.html
 https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html
 https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/
+https://www.tigrisdata.com/blog/temp-creds/
