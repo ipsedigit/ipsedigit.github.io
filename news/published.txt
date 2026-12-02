@@ -2498,3 +2498,4 @@ https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-ad
 https://www.tigrisdata.com/blog/temp-creds/
 https://simonwillison.net/2026/Dec/1/at-protocol-spaces/
 https://simonwillison.net/2026/Dec/1/datasette-2/
+https://www.darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking
