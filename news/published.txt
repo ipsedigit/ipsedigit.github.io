@@ -2497,3 +2497,4 @@ https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html
 https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/
 https://www.tigrisdata.com/blog/temp-creds/
 https://simonwillison.net/2026/Dec/1/at-protocol-spaces/
+https://simonwillison.net/2026/Dec/1/datasette-2/
