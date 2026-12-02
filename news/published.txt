@@ -2500,3 +2500,4 @@ https://simonwillison.net/2026/Dec/1/at-protocol-spaces/
 https://simonwillison.net/2026/Dec/1/datasette-2/
 https://www.darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking
 https://simonwillison.net/2026/Dec/1/ty/
+https://thenewstack.io/broadcom-ai-vulnerability-remediation/
