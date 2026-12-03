@@ -2501,3 +2501,5 @@ https://simonwillison.net/2026/Dec/1/datasette-2/
 https://www.darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking
 https://simonwillison.net/2026/Dec/1/ty/
 https://thenewstack.io/broadcom-ai-vulnerability-remediation/
+https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html
+https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html
