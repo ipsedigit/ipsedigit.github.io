@@ -2505,3 +2505,4 @@ https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html
 https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html
 https://www.computerenhance.com/p/video-posts-can-now-be-downloaded
 https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html
+https://simonwillison.net/2026/Dec/2/datasette-charts/
