@@ -2508,3 +2508,4 @@ https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html
 https://simonwillison.net/2026/Dec/2/datasette-charts/
 https://simonwillison.net/2026/Dec/3/matthew-prince/
 https://simonwillison.net/2026/Dec/2/datasette/
+https://simonwillison.net/2026/Dec/1/datasette/
