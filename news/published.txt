@@ -2510,3 +2510,5 @@ https://simonwillison.net/2026/Dec/3/matthew-prince/
 https://simonwillison.net/2026/Dec/2/datasette/
 https://simonwillison.net/2026/Dec/1/datasette/
 https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/
+https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/
+https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/
