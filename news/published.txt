@@ -2513,3 +2513,4 @@ https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/
 https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/
 https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/
 https://seangoedecke.com/ai-mathematics-does-not-rely-on-brute-force/
+https://drewdevault.com/blog/A-weird-little-terminal/
