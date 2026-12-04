@@ -2514,3 +2514,4 @@ https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-ca
 https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/
 https://seangoedecke.com/ai-mathematics-does-not-rely-on-brute-force/
 https://drewdevault.com/blog/A-weird-little-terminal/
+https://simonwillison.net/2026/Dec/3/datasette-graphql/
