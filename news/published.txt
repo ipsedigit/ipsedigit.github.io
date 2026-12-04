@@ -2515,3 +2515,4 @@ https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-
 https://seangoedecke.com/ai-mathematics-does-not-rely-on-brute-force/
 https://drewdevault.com/blog/A-weird-little-terminal/
 https://simonwillison.net/2026/Dec/3/datasette-graphql/
+https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/
