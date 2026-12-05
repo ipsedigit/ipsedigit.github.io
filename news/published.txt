@@ -2522,3 +2522,4 @@ https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribu
 https://simonwillison.net/2026/Dec/4/talk-python/
 https://simonwillison.net/2026/Dec/5/lawrence-lessig/
 https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html
+https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/
