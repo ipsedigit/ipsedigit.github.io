@@ -2520,3 +2520,4 @@ https://simonwillison.net/2026/Dec/4/november/
 https://simonwillison.net/2026/Dec/4/datasette-lite/
 https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/
 https://simonwillison.net/2026/Dec/4/talk-python/
+https://simonwillison.net/2026/Dec/5/lawrence-lessig/
