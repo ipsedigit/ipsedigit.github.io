@@ -1167,3 +1167,4 @@
 2026-12-04:ai:ai:breaking
 2026-12-04:security:security:breaking
 2026-12-04:ai:mlops:breaking
+2026-12-05:security:malware:breaking

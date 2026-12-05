@@ -2518,3 +2518,4 @@ https://simonwillison.net/2026/Dec/3/datasette-graphql/
 https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/
 https://simonwillison.net/2026/Dec/4/november/
 https://simonwillison.net/2026/Dec/4/datasette-lite/
+https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/
