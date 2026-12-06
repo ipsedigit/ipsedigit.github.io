@@ -2528,3 +2528,4 @@ https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html
 https://simonwillison.net/2026/Dec/5/datasette-agent/
 https://dev.to/howattractiveami/how-to-measure-face-symmetry-from-landmarks-and-why-a-small-head-turn-breaks-it-25k6
 https://simonwillison.net/2026/Dec/5/datasette-llm/
+https://thenewstack.io/compute-pointer-migration-rollback/
