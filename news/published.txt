@@ -2530,3 +2530,4 @@ https://dev.to/howattractiveami/how-to-measure-face-symmetry-from-landmarks-and-
 https://simonwillison.net/2026/Dec/5/datasette-llm/
 https://thenewstack.io/compute-pointer-migration-rollback/
 https://simonwillison.net/2026/Dec/6/datasette-apps/
+https://www.docker.com/blog/docker-and-the-move-to-post-quantum-cryptography/

@@ -1173,3 +1173,4 @@
 2026-12-06:security:malware:breaking
 2026-12-06:ai:ai:breaking
 2026-12-06:software-engineering:architecture:deep
+2026-12-07:cloud:cloud:breaking
