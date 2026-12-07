@@ -2534,3 +2534,4 @@ https://www.docker.com/blog/docker-and-the-move-to-post-quantum-cryptography/
 https://seangoedecke.com/relentless-positivity-in-big-tech-companies/
 https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html
 https://simonwillison.net/2026/Dec/7/llm-ui-smells/
+https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html
