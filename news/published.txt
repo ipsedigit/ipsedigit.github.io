@@ -2541,3 +2541,4 @@ https://www.docker.com/blog/docker-sandboxes-claude-code-in-zed/
 https://thenewstack.io/cognition-devin-red-teaming/
 https://simonwillison.net/2026/Dec/7/llm/
 https://simonwillison.net/2026/Dec/7/datasette-llm-2/
+https://www.troyhunt.com/weekly-update-533/
