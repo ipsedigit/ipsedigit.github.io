@@ -2537,3 +2537,5 @@ https://simonwillison.net/2026/Dec/7/llm-ui-smells/
 https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html
 https://thenewstack.io/amodei-frontier-ai-legislation/
 https://simonwillison.net/2026/Dec/7/transcribe-2/
+https://www.docker.com/blog/docker-sandboxes-claude-code-in-zed/
+https://thenewstack.io/cognition-devin-red-teaming/
