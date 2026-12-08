@@ -1179,3 +1179,4 @@
 2026-12-07:ai:ai:breaking
 2026-12-08:ai:llm:breaking
 2026-12-08:security:security:breaking
+2026-12-08:ai:ai:deep
