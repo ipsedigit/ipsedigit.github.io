@@ -2545,3 +2545,5 @@ https://www.troyhunt.com/weekly-update-533/
 http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html
 https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation
 https://simonwillison.net/2026/Dec/8/earshot/
+https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/
+https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html
