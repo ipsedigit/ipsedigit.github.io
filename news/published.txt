@@ -2547,3 +2547,4 @@ https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-spe
 https://simonwillison.net/2026/Dec/8/earshot/
 https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/
 https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html
+http://brooker.co.za/blog/2026/12/08/incorrectness.html
