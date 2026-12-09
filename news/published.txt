@@ -2550,3 +2550,4 @@ https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html
 http://brooker.co.za/blog/2026/12/08/incorrectness.html
 https://simonwillison.net/2026/Dec/9/dbshare-town/
 https://simonwillison.net/2026/Dec/8/the-datasette-json-api/
+https://simonwillison.net/2026/Dec/7/datasette-release-notes/
