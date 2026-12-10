@@ -2563,3 +2563,4 @@ https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/
 https://blog.cloudflare.com/introducing-cloud-workload-security/
 https://kubernetes.io/blog/2026/09/14/csi-changed-block-tracking-beta/
 https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft
+https://www.computerenhance.com/p/q-and-a-89-2026-12-10
