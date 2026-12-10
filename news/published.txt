@@ -2560,3 +2560,4 @@ https://simonwillison.net/2026/Dec/10/donate/
 https://simonwillison.net/2026/Dec/10/claude-model-4/
 https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html
 https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/
+https://blog.cloudflare.com/introducing-cloud-workload-security/
