@@ -2554,3 +2554,4 @@ https://simonwillison.net/2026/Dec/7/datasette-release-notes/
 https://simonwillison.net/2026/Dec/9/datasette/
 https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/
 https://thehackernews.com/2026/12/patchwork-hackers-target-123.html
+https://simonwillison.net/2026/Dec/9/running-local-llms/
