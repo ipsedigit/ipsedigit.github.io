@@ -1185,3 +1185,4 @@
 2026-12-10:security:security:breaking
 2026-12-10:security:threat-intel:breaking
 2026-12-10:security:security:breaking
+2026-12-10:ai:ai:breaking
