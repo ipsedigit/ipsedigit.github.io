@@ -1187,3 +1187,5 @@
 2026-12-10:security:security:breaking
 2026-12-10:ai:ai:breaking
 2026-12-10:cloud:aws:breaking
+2026-12-10:cloud:kubernetes:breaking
+2026-12-10:ai:ai:deep
