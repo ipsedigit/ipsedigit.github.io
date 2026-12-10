@@ -2556,3 +2556,4 @@ https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-clou
 https://thehackernews.com/2026/12/patchwork-hackers-target-123.html
 https://simonwillison.net/2026/Dec/9/running-local-llms/
 https://dev.to/andreagomez/hashicorps-ci-breach-makes-release-provenance-a-live-incident-record-2pfa
+https://simonwillison.net/2026/Dec/10/donate/
