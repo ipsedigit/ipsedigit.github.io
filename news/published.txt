@@ -2571,3 +2571,4 @@ https://seangoedecke.com/software-factories-should-have-a-low-output-volume/
 https://thenewstack.io/mergers-acquisitions-cloud-inventory/
 https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/
 https://simonwillison.net/2026/Dec/10/sqlite-utils/
+https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/
