@@ -2573,3 +2573,4 @@ https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/
 https://simonwillison.net/2026/Dec/10/sqlite-utils/
 https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/
 https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/
+https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/
