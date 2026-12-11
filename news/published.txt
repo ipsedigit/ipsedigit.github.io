@@ -2569,3 +2569,4 @@ https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html
 https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games
 https://seangoedecke.com/software-factories-should-have-a-low-output-volume/
 https://thenewstack.io/mergers-acquisitions-cloud-inventory/
+https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/
