@@ -2570,3 +2570,4 @@ https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive
 https://seangoedecke.com/software-factories-should-have-a-low-output-volume/
 https://thenewstack.io/mergers-acquisitions-cloud-inventory/
 https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/
+https://simonwillison.net/2026/Dec/10/sqlite-utils/
