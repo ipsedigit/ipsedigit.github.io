@@ -2567,3 +2567,4 @@ https://www.computerenhance.com/p/q-and-a-89-2026-12-10
 https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/
 https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html
 https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games
+https://seangoedecke.com/software-factories-should-have-a-low-output-volume/
