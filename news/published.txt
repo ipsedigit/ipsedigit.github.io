@@ -2576,3 +2576,4 @@ https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjs
 https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/
 https://thenewstack.io/trace-act-chinese-open-weight/
 https://vercel.com/changelog/vercel-cdn-adds-cache-bypass-rules-for-frameworks
+https://simonwillison.net/2026/Dec/9/datasette-llama-server/
