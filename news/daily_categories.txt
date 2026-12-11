@@ -1194,3 +1194,5 @@
 2026-12-11:ai:ai-research:deep
 2026-12-11:security:security:breaking
 2026-12-11:ai:ai:breaking
+2026-12-11:ai:ai:breaking
+2026-12-11:devtools:frameworks:breaking
