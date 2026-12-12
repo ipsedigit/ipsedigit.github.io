@@ -2583,3 +2583,4 @@ https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/
 https://dev.to/digitechgenai/gh-300-exam-guide-2026-the-6-skill-areas-their-weights-and-a-14-day-study-plan-556o
 https://simonwillison.net/2026/Dec/11/gpt-63-astra/
 https://simonwillison.net/2026/Dec/11/datasette-graphql/
+https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent

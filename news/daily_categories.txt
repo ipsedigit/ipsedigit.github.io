@@ -1199,3 +1199,4 @@
 2026-12-12:security:threat-intel:breaking
 2026-12-12:cloud:kubernetes:breaking
 2026-12-12:software-engineering:architecture:deep
+2026-12-12:ai:ai:breaking
