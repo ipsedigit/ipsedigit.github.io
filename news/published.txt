@@ -2580,3 +2580,4 @@ https://simonwillison.net/2026/Dec/9/datasette-llama-server/
 https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html
 https://kubernetes.io/blog/2026/07/14/custom-metrics-exporter-kubernetes/
 https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/
+https://dev.to/digitechgenai/gh-300-exam-guide-2026-the-6-skill-areas-their-weights-and-a-14-day-study-plan-556o

@@ -1198,3 +1198,4 @@
 2026-12-11:devtools:frameworks:breaking
 2026-12-12:security:threat-intel:breaking
 2026-12-12:cloud:kubernetes:breaking
+2026-12-12:software-engineering:architecture:deep
