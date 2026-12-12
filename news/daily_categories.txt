@@ -1196,3 +1196,5 @@
 2026-12-11:ai:ai:breaking
 2026-12-11:ai:ai:breaking
 2026-12-11:devtools:frameworks:breaking
+2026-12-12:security:threat-intel:breaking
+2026-12-12:cloud:kubernetes:breaking
