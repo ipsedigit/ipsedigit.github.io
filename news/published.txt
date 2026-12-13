@@ -2589,3 +2589,4 @@ https://simonwillison.net/2026/Dec/8/datasette/
 https://lucumr.pocoo.org/2026/12/12/debugging-routers/
 https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/
 https://kubernetes.io/blog/2026/07/13/introducing-headlamp-plugin-for-kubeflow/
+https://seangoedecke.com/software-bugs-are-socially-constructed/
