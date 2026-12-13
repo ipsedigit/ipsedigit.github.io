@@ -2587,3 +2587,4 @@ https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-inv
 https://simonwillison.net/2026/Dec/8/anthropic/
 https://simonwillison.net/2026/Dec/8/datasette/
 https://lucumr.pocoo.org/2026/12/12/debugging-routers/
+https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/
