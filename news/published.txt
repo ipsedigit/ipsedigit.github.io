@@ -2591,3 +2591,4 @@ https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/
 https://kubernetes.io/blog/2026/07/13/introducing-headlamp-plugin-for-kubeflow/
 https://seangoedecke.com/software-bugs-are-socially-constructed/
 https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/
+https://dev.to/nextstack/zero-click-exploit-mechanism-how-attackers-bypass-smartphone-security-3jh4
