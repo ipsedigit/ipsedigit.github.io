@@ -2600,3 +2600,5 @@ https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html
 https://simonwillison.net/2026/Dec/13/shot-scraper-video/
 https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html
 https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html
+https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/
+https://dev.to/kalemi/cycjimmysemantic-release-action-versions-outputs-and-push-permissions-5c7a
