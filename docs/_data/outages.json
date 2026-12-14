@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-14T00:10:36.500058+00:00",
+  "generated_at": "2026-12-14T14:16:23.132249+00:00",
   "summary": {
     "total": 26,
-    "operational": 16,
-    "degraded": 7,
+    "operational": 17,
+    "degraded": 6,
     "outage": 1,
     "unknown": 2
   },
@@ -166,18 +166,18 @@
       "domain": "status.zoom.us",
       "category": "communication",
       "status": "operational",
-      "description": "",
-      "incident_url": "",
-      "updated_at": ""
+      "description": "Service Degradation Affecting Zoom billing & payments pages.",
+      "incident_url": "https://stspg.io/zsvtzkmr1575",
+      "updated_at": "2026-12-14T03:36:06.618-08:00"
     },
     {
       "name": "Twilio",
       "domain": "status.twilio.com",
       "category": "payments",
       "status": "degraded",
-      "description": "SMS Delivery Delays from Twilio to Multiple Networks in Netherlands",
-      "incident_url": "https://stspg.io/yjzvvpy9fjfb",
-      "updated_at": "2026-12-13T16:01:29.063-08:00"
+      "description": "Voice Call Failures From Network Subscriber to a Subset of Twilio Israel Phone Numbers",
+      "incident_url": "https://stspg.io/f04wm0qrtx3n",
+      "updated_at": "2026-12-14T04:36:38.720-08:00"
     },
     {
       "name": "Elastic Cloud",
@@ -186,7 +186,7 @@
       "status": "outage",
       "description": "Issues with Deployments on Azure",
       "incident_url": "https://stspg.io/3jt91cqly4xb",
-      "updated_at": "2026-12-13T21:39:52.800Z"
+      "updated_at": "2026-12-14T09:45:31.855Z"
     },
     {
       "name": "MongoDB Atlas",
@@ -201,10 +201,10 @@
       "name": "Snowflake",
       "domain": "status.snowflake.com",
       "category": "data",
-      "status": "degraded",
-      "description": "INC20000401",
-      "incident_url": "https://stspg.io/zwsswrpn2m61",
-      "updated_at": "2026-12-13T22:40:57.832Z"
+      "status": "operational",
+      "description": "",
+      "incident_url": "",
+      "updated_at": ""
     },
     {
       "name": "Anthropic",
@@ -335,6 +335,6 @@
       "updated_at": ""
     }
   ],
-  "incidents_html": "<div class=\"outage-banner outage-banner--warn\"><span class=\"outage-banner__icon\">⚠</span> 7 active incidents</div>\n<div class=\"outage-section\"><div class=\"section-head\"><span class=\"section-label\">Active Incidents</span><div class=\"section-line\"></div></div><div class=\"outage-list\">\n<a class=\"outage-item outage-item--active\" href=\"https://stspg.io/9cqy5dl3s18r\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Akamai</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">Microsoft IIS/ASP.NET Vulnerabilities (CVE-2026-142748 - CVE-2026-145705 and CVE-2026-105519)</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://www.cloudflarestatus.com/incidents/0ocqieaifg7h\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Cloudflare</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">Changes to Cloudflare Workers are not producing Event Subscription events</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://slack-status.com/2026-12/fba5a1806dc01de1\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Slack</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">Hybrid Post-Quantum Encryption Updates</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://stspg.io/yjzvvpy9fjfb\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Twilio</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">SMS Delivery Delays from Twilio to Multiple Networks in Netherlands</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://stspg.io/3jt91cqly4xb\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Elastic Cloud</span><span class=\"outage-impact impact-major\">MAJOR</span><span class=\"outage-name\">Issues with Deployments on Azure</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://stspg.io/0w450jd5ttjm\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">MongoDB Atlas</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">MongoDB Atlas: Clusters in Azure may be unavailable</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://stspg.io/zwsswrpn2m61\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Snowflake</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">INC20000401</span></a>\n</div></div>\n<p class=\"outage-timestamp\">Last updated: 2026-12-14 00:10 UTC</p>",
+  "incidents_html": "<div class=\"outage-banner outage-banner--warn\"><span class=\"outage-banner__icon\">⚠</span> 6 active incidents</div>\n<div class=\"outage-section\"><div class=\"section-head\"><span class=\"section-label\">Active Incidents</span><div class=\"section-line\"></div></div><div class=\"outage-list\">\n<a class=\"outage-item outage-item--active\" href=\"https://stspg.io/9cqy5dl3s18r\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Akamai</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">Microsoft IIS/ASP.NET Vulnerabilities (CVE-2026-142748 - CVE-2026-145705 and CVE-2026-105519)</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://www.cloudflarestatus.com/incidents/0ocqieaifg7h\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Cloudflare</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">Changes to Cloudflare Workers are not producing Event Subscription events</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://slack-status.com/2026-12/fba5a1806dc01de1\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Slack</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">Hybrid Post-Quantum Encryption Updates</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://stspg.io/f04wm0qrtx3n\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Twilio</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">Voice Call Failures From Network Subscriber to a Subset of Twilio Israel Phone Numbers</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://stspg.io/3jt91cqly4xb\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Elastic Cloud</span><span class=\"outage-impact impact-major\">MAJOR</span><span class=\"outage-name\">Issues with Deployments on Azure</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://stspg.io/0w450jd5ttjm\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">MongoDB Atlas</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">MongoDB Atlas: Clusters in Azure may be unavailable</span></a>\n</div></div>\n<p class=\"outage-timestamp\">Last updated: 2026-12-14 14:16 UTC</p>",
   "community": []
 }
