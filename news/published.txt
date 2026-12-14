@@ -2598,3 +2598,5 @@ https://simonwillison.net/2026/Dec/13/astra-is-a-beast/
 https://xeiaso.net/blog/2026/bullying-works/
 https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html
 https://simonwillison.net/2026/Dec/13/shot-scraper-video/
+https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html
+https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html
