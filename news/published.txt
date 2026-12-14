@@ -2594,3 +2594,4 @@ https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/
 https://dev.to/nextstack/zero-click-exploit-mechanism-how-attackers-bypass-smartphone-security-3jh4
 https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/
 https://seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/
+https://simonwillison.net/2026/Dec/13/astra-is-a-beast/
