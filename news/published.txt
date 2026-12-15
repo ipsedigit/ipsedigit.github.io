@@ -2602,3 +2602,5 @@ https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html
 https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html
 https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/
 https://dev.to/kalemi/cycjimmysemantic-release-action-versions-outputs-and-push-permissions-5c7a
+https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/
+https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/
