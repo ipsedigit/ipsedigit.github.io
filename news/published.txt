@@ -2606,3 +2606,4 @@ https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin
 https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/
 https://simonwillison.net/2026/Dec/14/refactoring-tables/
 https://simonwillison.net/2026/Dec/14/sarah-drasner/
+https://simonwillison.net/2026/Dec/14/sqlite-utils/
