@@ -2604,3 +2604,4 @@ https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-sp
 https://dev.to/kalemi/cycjimmysemantic-release-action-versions-outputs-and-push-permissions-5c7a
 https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/
 https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/
+https://simonwillison.net/2026/Dec/14/refactoring-tables/
