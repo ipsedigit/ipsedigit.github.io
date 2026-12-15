@@ -2609,3 +2609,4 @@ https://simonwillison.net/2026/Dec/14/sarah-drasner/
 https://simonwillison.net/2026/Dec/14/sqlite-utils/
 https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html
 https://www.troyhunt.com/weekly-update-534/
+https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/

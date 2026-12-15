@@ -1210,3 +1210,4 @@
 2026-12-15:security:malware:breaking
 2026-12-15:security:security:breaking
 2026-12-15:ai:ai:breaking
+2026-12-15:ai:llm:community
