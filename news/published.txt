@@ -2614,3 +2614,4 @@ https://simonwillison.net/2026/Dec/15/hn-50906511/
 https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/
 https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/
 https://thenewstack.io/checkmarx-ai-vulnerability-prioritization/
+https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/
