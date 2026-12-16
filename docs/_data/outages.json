@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-15T11:36:49.565861+00:00",
+  "generated_at": "2026-12-16T05:15:22.800805+00:00",
   "summary": {
     "total": 26,
-    "operational": 18,
-    "degraded": 5,
+    "operational": 17,
+    "degraded": 6,
     "outage": 1,
     "unknown": 2
   },
@@ -159,25 +159,25 @@
       "status": "degraded",
       "description": "Hybrid Post-Quantum Encryption Updates",
       "incident_url": "https://slack-status.com/2026-12/fba5a1806dc01de1",
-      "updated_at": "2026-12-14T15:31:37-08:00"
+      "updated_at": "2026-12-15T14:47:05-08:00"
     },
     {
       "name": "Zoom",
       "domain": "status.zoom.us",
       "category": "communication",
-      "status": "operational",
-      "description": "",
-      "incident_url": "",
-      "updated_at": ""
+      "status": "degraded",
+      "description": "Service Degradation Affecting Inbound Calls for a subset of users with Zoom Contact Center",
+      "incident_url": "https://stspg.io/4tpr1q19vhv8",
+      "updated_at": "2026-12-15T11:45:15.565-08:00"
     },
     {
       "name": "Twilio",
       "domain": "status.twilio.com",
       "category": "payments",
       "status": "degraded",
-      "description": "MMS Delivery Delays from a Subset of Twilio Long Codes to Multiple Networks in United States",
-      "incident_url": "https://stspg.io/h98bx5mqnszz",
-      "updated_at": "2026-12-14T23:31:02.041-08:00"
+      "description": "SMS Delivery Delays from a Subset of Twilio Phone Numbers to Brisanet Brazil",
+      "incident_url": "https://stspg.io/zcy1880828x3",
+      "updated_at": "2026-12-15T21:02:54.283-08:00"
     },
     {
       "name": "Elastic Cloud",
@@ -186,7 +186,7 @@
       "status": "outage",
       "description": "Issues with Deployments on Azure",
       "incident_url": "https://stspg.io/3jt91cqly4xb",
-      "updated_at": "2026-12-15T09:33:58.758Z"
+      "updated_at": "2026-12-15T22:55:47.148Z"
     },
     {
       "name": "MongoDB Atlas",
@@ -220,9 +220,9 @@
       "domain": "status.openai.com",
       "category": "ai",
       "status": "degraded",
-      "description": "Elevated errors with Responses API background mode",
+      "description": "Some private plugin skills may not load in ChatGPT",
       "incident_url": "",
-      "updated_at": "2026-12-15T10:52:01Z"
+      "updated_at": "2026-12-16T01:56:12Z"
     },
     {
       "name": "Atlassian",
@@ -335,6 +335,6 @@
       "updated_at": ""
     }
   ],
-  "incidents_html": "<div class=\"outage-banner outage-banner--warn\"><span class=\"outage-banner__icon\">⚠</span> 5 active incidents</div>\n<div class=\"outage-section\"><div class=\"section-head\"><span class=\"section-label\">Active Incidents</span><div class=\"section-line\"></div></div><div class=\"outage-list\">\n<a class=\"outage-item outage-item--active\" href=\"https://stspg.io/bmw9f2n87vp9\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Akamai</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">Bot Manager Premier Telemetry Issues</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://www.cloudflarestatus.com/incidents/0ocqieaifg7h\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Cloudflare</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">Changes to Cloudflare Workers are not producing Event Subscription events</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://slack-status.com/2026-12/fba5a1806dc01de1\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Slack</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">Hybrid Post-Quantum Encryption Updates</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://stspg.io/h98bx5mqnszz\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Twilio</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">MMS Delivery Delays from a Subset of Twilio Long Codes to Multiple Networks in United States</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://stspg.io/3jt91cqly4xb\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Elastic Cloud</span><span class=\"outage-impact impact-major\">MAJOR</span><span class=\"outage-name\">Issues with Deployments on Azure</span></a>\n</div></div>\n<p class=\"outage-timestamp\">Last updated: 2026-12-15 11:36 UTC</p>",
+  "incidents_html": "<div class=\"outage-banner outage-banner--warn\"><span class=\"outage-banner__icon\">⚠</span> 6 active incidents</div>\n<div class=\"outage-section\"><div class=\"section-head\"><span class=\"section-label\">Active Incidents</span><div class=\"section-line\"></div></div><div class=\"outage-list\">\n<a class=\"outage-item outage-item--active\" href=\"https://stspg.io/bmw9f2n87vp9\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Akamai</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">Bot Manager Premier Telemetry Issues</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://www.cloudflarestatus.com/incidents/0ocqieaifg7h\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Cloudflare</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">Changes to Cloudflare Workers are not producing Event Subscription events</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://slack-status.com/2026-12/fba5a1806dc01de1\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Slack</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">Hybrid Post-Quantum Encryption Updates</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://stspg.io/4tpr1q19vhv8\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Zoom</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">Service Degradation Affecting Inbound Calls for a subset of users with Zoom Contact Center</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://stspg.io/zcy1880828x3\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Twilio</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">SMS Delivery Delays from a Subset of Twilio Phone Numbers to Brisanet Brazil</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://stspg.io/3jt91cqly4xb\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Elastic Cloud</span><span class=\"outage-impact impact-major\">MAJOR</span><span class=\"outage-name\">Issues with Deployments on Azure</span></a>\n</div></div>\n<p class=\"outage-timestamp\">Last updated: 2026-12-16 05:15 UTC</p>",
   "community": []
 }
