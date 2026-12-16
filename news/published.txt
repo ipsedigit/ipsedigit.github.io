@@ -2611,3 +2611,4 @@ https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html
 https://www.troyhunt.com/weekly-update-534/
 https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/
 https://simonwillison.net/2026/Dec/15/hn-50906511/
+https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/
