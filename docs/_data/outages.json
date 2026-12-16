@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-16T05:15:22.800805+00:00",
+  "generated_at": "2026-12-16T16:07:16.904198+00:00",
   "summary": {
     "total": 26,
-    "operational": 17,
-    "degraded": 6,
+    "operational": 18,
+    "degraded": 5,
     "outage": 1,
     "unknown": 2
   },
@@ -175,9 +175,9 @@
       "domain": "status.twilio.com",
       "category": "payments",
       "status": "degraded",
-      "description": "SMS Delivery Delays from a Subset of Twilio Phone Numbers to Brisanet Brazil",
-      "incident_url": "https://stspg.io/zcy1880828x3",
-      "updated_at": "2026-12-15T21:02:54.283-08:00"
+      "description": "Voice Call Post Dial Delay from a Subset of Twilio Phone Numbers to Mexico",
+      "incident_url": "https://stspg.io/jtf1q03fjf6t",
+      "updated_at": "2026-12-16T05:19:31.873-08:00"
     },
     {
       "name": "Elastic Cloud",
@@ -186,7 +186,7 @@
       "status": "outage",
       "description": "Issues with Deployments on Azure",
       "incident_url": "https://stspg.io/3jt91cqly4xb",
-      "updated_at": "2026-12-15T22:55:47.148Z"
+      "updated_at": "2026-12-16T11:13:36.179Z"
     },
     {
       "name": "MongoDB Atlas",
@@ -219,10 +219,10 @@
       "name": "OpenAI",
       "domain": "status.openai.com",
       "category": "ai",
-      "status": "degraded",
-      "description": "Some private plugin skills may not load in ChatGPT",
+      "status": "operational",
+      "description": "",
       "incident_url": "",
-      "updated_at": "2026-12-16T01:56:12Z"
+      "updated_at": ""
     },
     {
       "name": "Atlassian",
@@ -335,6 +335,6 @@
       "updated_at": ""
     }
   ],
-  "incidents_html": "<div class=\"outage-banner outage-banner--warn\"><span class=\"outage-banner__icon\">⚠</span> 6 active incidents</div>\n<div class=\"outage-section\"><div class=\"section-head\"><span class=\"section-label\">Active Incidents</span><div class=\"section-line\"></div></div><div class=\"outage-list\">\n<a class=\"outage-item outage-item--active\" href=\"https://stspg.io/bmw9f2n87vp9\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Akamai</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">Bot Manager Premier Telemetry Issues</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://www.cloudflarestatus.com/incidents/0ocqieaifg7h\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Cloudflare</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">Changes to Cloudflare Workers are not producing Event Subscription events</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://slack-status.com/2026-12/fba5a1806dc01de1\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Slack</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">Hybrid Post-Quantum Encryption Updates</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://stspg.io/4tpr1q19vhv8\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Zoom</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">Service Degradation Affecting Inbound Calls for a subset of users with Zoom Contact Center</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://stspg.io/zcy1880828x3\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Twilio</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">SMS Delivery Delays from a Subset of Twilio Phone Numbers to Brisanet Brazil</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://stspg.io/3jt91cqly4xb\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Elastic Cloud</span><span class=\"outage-impact impact-major\">MAJOR</span><span class=\"outage-name\">Issues with Deployments on Azure</span></a>\n</div></div>\n<p class=\"outage-timestamp\">Last updated: 2026-12-16 05:15 UTC</p>",
+  "incidents_html": "<div class=\"outage-banner outage-banner--warn\"><span class=\"outage-banner__icon\">⚠</span> 6 active incidents</div>\n<div class=\"outage-section\"><div class=\"section-head\"><span class=\"section-label\">Active Incidents</span><div class=\"section-line\"></div></div><div class=\"outage-list\">\n<a class=\"outage-item outage-item--active\" href=\"https://stspg.io/bmw9f2n87vp9\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Akamai</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">Bot Manager Premier Telemetry Issues</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://www.cloudflarestatus.com/incidents/0ocqieaifg7h\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Cloudflare</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">Changes to Cloudflare Workers are not producing Event Subscription events</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://slack-status.com/2026-12/fba5a1806dc01de1\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Slack</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">Hybrid Post-Quantum Encryption Updates</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://stspg.io/4tpr1q19vhv8\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Zoom</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">Service Degradation Affecting Inbound Calls for a subset of users with Zoom Contact Center</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://stspg.io/jtf1q03fjf6t\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Twilio</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">Voice Call Post Dial Delay from a Subset of Twilio Phone Numbers to Mexico</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://stspg.io/3jt91cqly4xb\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Elastic Cloud</span><span class=\"outage-impact impact-major\">MAJOR</span><span class=\"outage-name\">Issues with Deployments on Azure</span></a>\n</div></div>\n<p class=\"outage-timestamp\">Last updated: 2026-12-16 16:07 UTC</p>",
   "community": []
 }
