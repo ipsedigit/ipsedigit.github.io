@@ -2617,3 +2617,4 @@ https://thenewstack.io/checkmarx-ai-vulnerability-prioritization/
 https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/
 https://simonwillison.net/2026/Dec/16/datasette/
 https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/
+https://simonwillison.net/2026/Dec/15/datasette-secrets/
