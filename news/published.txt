@@ -2620,3 +2620,4 @@ https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/
 https://simonwillison.net/2026/Dec/15/datasette-secrets/
 https://blog.cloudflare.com/oidc-workers-bindings/
 https://newsletter.pragmaticengineer.com/p/exact-deepdive
+https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/
