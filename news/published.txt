@@ -2622,3 +2622,5 @@ https://blog.cloudflare.com/oidc-workers-bindings/
 https://newsletter.pragmaticengineer.com/p/exact-deepdive
 https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/
 https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/
+https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/
+https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/
