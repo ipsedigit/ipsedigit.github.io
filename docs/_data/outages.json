@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-17T10:23:28.977033+00:00",
+  "generated_at": "2026-12-17T16:50:16.997275+00:00",
   "summary": {
     "total": 26,
-    "operational": 18,
-    "degraded": 5,
+    "operational": 17,
+    "degraded": 6,
     "outage": 1,
     "unknown": 2
   },
@@ -40,18 +40,18 @@
       "domain": "status.akamai.com",
       "category": "cdn",
       "status": "degraded",
-      "description": "CPS Issues for DV certificates",
-      "incident_url": "https://stspg.io/nfrntrxdb6ry",
-      "updated_at": "2026-12-17T08:54:12.003Z"
+      "description": "Bot Manager Premier Telemetry Issues",
+      "incident_url": "https://stspg.io/bmw9f2n87vp9",
+      "updated_at": "2026-12-14T18:14:38.304Z"
     },
     {
       "name": "Cloudflare",
       "domain": "cloudflarestatus.com",
       "category": "cdn",
       "status": "degraded",
-      "description": "Changes to Cloudflare Workers are not producing Event Subscription events",
-      "incident_url": "https://www.cloudflarestatus.com/incidents/0ocqieaifg7h",
-      "updated_at": "2026-11-11T05:05:06.331Z"
+      "description": "Network Performance Issues in Asia Pacific",
+      "incident_url": "https://www.cloudflarestatus.com/incidents/yjleq6nkou95",
+      "updated_at": "2026-12-17T12:52:27.246Z"
     },
     {
       "name": "CircleCI",
@@ -129,10 +129,10 @@
       "name": "Sentry",
       "domain": "status.sentry.io",
       "category": "observability",
-      "status": "operational",
-      "description": "",
-      "incident_url": "",
-      "updated_at": ""
+      "status": "degraded",
+      "description": "Error event processing is delayed",
+      "incident_url": "https://stspg.io/6f2l4hk7s56j",
+      "updated_at": "2026-12-17T16:12:35.469Z"
     },
     {
       "name": "Discord",
@@ -175,9 +175,9 @@
       "domain": "status.twilio.com",
       "category": "payments",
       "status": "degraded",
-      "description": "SMS Delivery Failures from Twilio Alphanumeric Sender IDs and Long Codes to Mobily Saudi Arabia",
-      "incident_url": "https://stspg.io/mtdgzr8xq0pj",
-      "updated_at": "2026-12-17T02:15:57.463-08:00"
+      "description": "Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
+      "incident_url": "https://stspg.io/ggt5n7cdcnmz",
+      "updated_at": "2026-12-17T00:28:38.117-08:00"
     },
     {
       "name": "Elastic Cloud",
@@ -335,6 +335,6 @@
       "updated_at": ""
     }
   ],
-  "incidents_html": "<div class=\"outage-banner outage-banner--warn\"><span class=\"outage-banner__icon\">⚠</span> 6 active incidents</div>\n<div class=\"outage-section\"><div class=\"section-head\"><span class=\"section-label\">Active Incidents</span><div class=\"section-line\"></div></div><div class=\"outage-list\">\n<a class=\"outage-item outage-item--active\" href=\"https://stspg.io/nfrntrxdb6ry\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Akamai</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">CPS Issues for DV certificates</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://www.cloudflarestatus.com/incidents/0ocqieaifg7h\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Cloudflare</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">Changes to Cloudflare Workers are not producing Event Subscription events</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://slack-status.com/2026-12/fba5a1806dc01de1\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Slack</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">Hybrid Post-Quantum Encryption Updates</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://stspg.io/4tpr1q19vhv8\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Zoom</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">Service Degradation Affecting Inbound Calls for a subset of users with Zoom Contact Center</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://stspg.io/mtdgzr8xq0pj\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Twilio</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">SMS Delivery Failures from Twilio Alphanumeric Sender IDs and Long Codes to Mobily Saudi Arabia</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://stspg.io/3jt91cqly4xb\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Elastic Cloud</span><span class=\"outage-impact impact-major\">MAJOR</span><span class=\"outage-name\">Issues with Deployments on Azure</span></a>\n</div></div>\n<p class=\"outage-timestamp\">Last updated: 2026-12-17 10:23 UTC</p>",
+  "incidents_html": "<div class=\"outage-banner outage-banner--warn\"><span class=\"outage-banner__icon\">⚠</span> 7 active incidents</div>\n<div class=\"outage-section\"><div class=\"section-head\"><span class=\"section-label\">Active Incidents</span><div class=\"section-line\"></div></div><div class=\"outage-list\">\n<a class=\"outage-item outage-item--active\" href=\"https://stspg.io/bmw9f2n87vp9\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Akamai</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">Bot Manager Premier Telemetry Issues</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://www.cloudflarestatus.com/incidents/yjleq6nkou95\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Cloudflare</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">Network Performance Issues in Asia Pacific</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://stspg.io/6f2l4hk7s56j\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Sentry</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">Error event processing is delayed</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://slack-status.com/2026-12/fba5a1806dc01de1\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Slack</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">Hybrid Post-Quantum Encryption Updates</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://stspg.io/4tpr1q19vhv8\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Zoom</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">Service Degradation Affecting Inbound Calls for a subset of users with Zoom Contact Center</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://stspg.io/ggt5n7cdcnmz\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Twilio</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://stspg.io/3jt91cqly4xb\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Elastic Cloud</span><span class=\"outage-impact impact-major\">MAJOR</span><span class=\"outage-name\">Issues with Deployments on Azure</span></a>\n</div></div>\n<p class=\"outage-timestamp\">Last updated: 2026-12-17 16:50 UTC</p>",
   "community": []
 }
