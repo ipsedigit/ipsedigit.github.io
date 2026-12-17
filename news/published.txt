@@ -2625,3 +2625,4 @@ https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/
 https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/
 https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/
 https://simonwillison.net/2026/Dec/16/datasette-enrichments/
+https://simonwillison.net/2026/Dec/16/sighting-420517649/
