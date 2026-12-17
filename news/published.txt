@@ -2626,3 +2626,4 @@ https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses
 https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/
 https://simonwillison.net/2026/Dec/16/datasette-enrichments/
 https://simonwillison.net/2026/Dec/16/sighting-420517649/
+https://www.infoq.com/news/2026/12/cisco-openai-shirudo/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global

@@ -1218,3 +1218,4 @@
 2026-12-16:ai:ai-infrastructure:breaking
 2026-12-17:security:security:breaking
 2026-12-17:security:malware:breaking
+2026-12-17:ai:ai:breaking
