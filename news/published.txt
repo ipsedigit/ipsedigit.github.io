@@ -2635,3 +2635,4 @@ https://seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/
 https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/
 https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go
 https://simonwillison.net/2026/Dec/17/re2-pyodide/
+https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/
