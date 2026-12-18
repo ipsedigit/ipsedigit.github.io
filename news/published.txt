@@ -2636,3 +2636,4 @@ https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exp
 https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go
 https://simonwillison.net/2026/Dec/17/re2-pyodide/
 https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/
+https://simonwillison.net/2026/Dec/18/hang-xu/
