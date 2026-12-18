@@ -2638,3 +2638,4 @@ https://simonwillison.net/2026/Dec/17/re2-pyodide/
 https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/
 https://simonwillison.net/2026/Dec/18/hang-xu/
 https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/
+https://nullprogram.com/blog/2026/12/18/
