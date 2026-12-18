@@ -2632,3 +2632,5 @@ https://simonwillison.net/2026/Dec/17/datasette-paper/
 https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/
 https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html
 https://seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/
+https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/
+https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go

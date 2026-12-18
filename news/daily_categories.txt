@@ -1221,3 +1221,5 @@
 2026-12-17:ai:ai:breaking
 2026-12-18:software-engineering:architecture:breaking
 2026-12-18:security:malware:breaking
+2026-12-18:security:security:breaking
+2026-12-18:ai:ai:deep
