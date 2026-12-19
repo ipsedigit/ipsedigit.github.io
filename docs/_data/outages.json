@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T20:26:49.607945+00:00",
+  "generated_at": "2026-12-19T23:22:53.865086+00:00",
   "summary": {
     "total": 26,
     "operational": 20,
@@ -51,7 +51,7 @@
       "status": "degraded",
       "description": "Network Performance Issues in São Paulo, Brazil",
       "incident_url": "https://www.cloudflarestatus.com/incidents/1se6byabmz0c",
-      "updated_at": "2026-12-19T19:35:40.582Z"
+      "updated_at": "2026-12-19T21:21:01.361Z"
     },
     {
       "name": "CircleCI",
@@ -335,6 +335,6 @@
       "updated_at": ""
     }
   ],
-  "incidents_html": "<div class=\"outage-banner outage-banner--warn\"><span class=\"outage-banner__icon\">⚠</span> 4 active incidents</div>\n<div class=\"outage-section\"><div class=\"section-head\"><span class=\"section-label\">Active Incidents</span><div class=\"section-line\"></div></div><div class=\"outage-list\">\n<a class=\"outage-item outage-item--active\" href=\"https://www.cloudflarestatus.com/incidents/1se6byabmz0c\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Cloudflare</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">Network Performance Issues in São Paulo, Brazil</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://stspg.io/frbzwytst7vp\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Twilio</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">SMS Delivery Receipt Delays from Twilio to Cogeno Canada</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://stspg.io/dkc6mdh8v0lc\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Elastic Cloud</span><span class=\"outage-impact impact-major\">MAJOR</span><span class=\"outage-name\">Azure Snapshot Corruption affecting certain Elasticsearch versions</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://stspg.io/l42xrw8rf59h\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Anthropic</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">Some users unable to sign in with Apple on the Claude iOS app</span></a>\n</div></div>\n<p class=\"outage-timestamp\">Last updated: 2026-12-19 20:26 UTC</p>",
+  "incidents_html": "<div class=\"outage-banner outage-banner--warn\"><span class=\"outage-banner__icon\">⚠</span> 4 active incidents</div>\n<div class=\"outage-section\"><div class=\"section-head\"><span class=\"section-label\">Active Incidents</span><div class=\"section-line\"></div></div><div class=\"outage-list\">\n<a class=\"outage-item outage-item--active\" href=\"https://www.cloudflarestatus.com/incidents/1se6byabmz0c\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Cloudflare</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">Network Performance Issues in São Paulo, Brazil</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://stspg.io/frbzwytst7vp\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Twilio</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">SMS Delivery Receipt Delays from Twilio to Cogeno Canada</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://stspg.io/dkc6mdh8v0lc\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Elastic Cloud</span><span class=\"outage-impact impact-major\">MAJOR</span><span class=\"outage-name\">Azure Snapshot Corruption affecting certain Elasticsearch versions</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://stspg.io/l42xrw8rf59h\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Anthropic</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">Some users unable to sign in with Apple on the Claude iOS app</span></a>\n</div></div>\n<p class=\"outage-timestamp\">Last updated: 2026-12-19 23:22 UTC</p>",
   "community": []
 }
