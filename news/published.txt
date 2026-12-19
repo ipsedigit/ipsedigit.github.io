@@ -2639,3 +2639,4 @@ https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-ente
 https://simonwillison.net/2026/Dec/18/hang-xu/
 https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/
 https://nullprogram.com/blog/2026/12/18/
+https://simonwillison.net/2026/Dec/18/search-open-data-portals/
