@@ -2640,3 +2640,6 @@ https://simonwillison.net/2026/Dec/18/hang-xu/
 https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/
 https://nullprogram.com/blog/2026/12/18/
 https://simonwillison.net/2026/Dec/18/search-open-data-portals/
+https://dev.to/karleeov/five-open-source-patterns-for-azure-ai-devops-and-iot-2p16
+https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/
+https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/

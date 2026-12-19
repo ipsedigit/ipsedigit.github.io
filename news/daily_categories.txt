@@ -1224,3 +1224,6 @@
 2026-12-18:security:security:breaking
 2026-12-18:ai:ai:deep
 2026-12-18:ai:llm:deep
+2026-12-19:ai:llm:community
+2026-12-19:security:malware:breaking
+2026-12-19:security:security:breaking
