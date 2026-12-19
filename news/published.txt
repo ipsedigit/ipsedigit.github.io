@@ -2646,3 +2646,4 @@ https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-
 https://simonwillison.net/2026/Dec/18/datasette-import-from-url/
 https://simonwillison.net/2026/Dec/18/datasette-open-data-search/
 https://simonwillison.net/2026/Dec/18/ijson-pyodide/
+https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/
