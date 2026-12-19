@@ -1227,3 +1227,4 @@
 2026-12-19:ai:llm:community
 2026-12-19:security:malware:breaking
 2026-12-19:security:security:breaking
+2026-12-19:security:vulnerability:breaking

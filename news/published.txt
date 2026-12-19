@@ -2647,3 +2647,4 @@ https://simonwillison.net/2026/Dec/18/datasette-import-from-url/
 https://simonwillison.net/2026/Dec/18/datasette-open-data-search/
 https://simonwillison.net/2026/Dec/18/ijson-pyodide/
 https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/
+https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html
