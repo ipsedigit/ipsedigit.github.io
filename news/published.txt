@@ -2649,3 +2649,4 @@ https://simonwillison.net/2026/Dec/18/ijson-pyodide/
 https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/
 https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html
 http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html
+https://simonwillison.net/2026/Dec/19/maciej-ceglowski/
