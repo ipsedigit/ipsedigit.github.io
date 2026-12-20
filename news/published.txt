@@ -2655,3 +2655,4 @@ https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html
 https://simonwillison.net/2026/Dec/19/datasette-io/
 https://simonwillison.net/2026/Dec/18/gilad-edelman/
 https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/
+https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/
