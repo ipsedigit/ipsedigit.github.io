@@ -2653,3 +2653,4 @@ https://simonwillison.net/2026/Dec/19/maciej-ceglowski/
 https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html
 https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html
 https://simonwillison.net/2026/Dec/19/datasette-io/
+https://simonwillison.net/2026/Dec/18/gilad-edelman/
