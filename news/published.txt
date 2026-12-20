@@ -2651,3 +2651,4 @@ https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html
 http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html
 https://simonwillison.net/2026/Dec/19/maciej-ceglowski/
 https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html
+https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html
