@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-20T18:55:22.621312+00:00",
+  "generated_at": "2026-12-20T22:12:41.588944+00:00",
   "summary": {
     "total": 26,
-    "operational": 20,
-    "degraded": 3,
+    "operational": 19,
+    "degraded": 4,
     "outage": 1,
     "unknown": 2
   },
@@ -93,10 +93,10 @@
       "name": "Vercel",
       "domain": "vercel-status.com",
       "category": "devtools",
-      "status": "operational",
-      "description": "",
-      "incident_url": "",
-      "updated_at": ""
+      "status": "degraded",
+      "description": "Elevated CDN request and function errors",
+      "incident_url": "https://stspg.io/hpyv3rdptmv5",
+      "updated_at": "2026-12-20T20:19:12.701Z"
     },
     {
       "name": "npm",
@@ -175,9 +175,9 @@
       "domain": "status.twilio.com",
       "category": "payments",
       "status": "degraded",
-      "description": "SMS Delivery Failures from a Subset of Twilio Long Codes to WOM Colombia",
-      "incident_url": "https://stspg.io/dtjq2t9z2y02",
-      "updated_at": "2026-12-20T09:04:26.478-08:00"
+      "description": "SMS Delivery Receipt Delays from Twilio to Cogeno Canada",
+      "incident_url": "https://stspg.io/frbzwytst7vp",
+      "updated_at": "2026-12-19T23:31:01.537-08:00"
     },
     {
       "name": "Elastic Cloud",
@@ -335,6 +335,6 @@
       "updated_at": ""
     }
   ],
-  "incidents_html": "<div class=\"outage-banner outage-banner--warn\"><span class=\"outage-banner__icon\">⚠</span> 4 active incidents</div>\n<div class=\"outage-section\"><div class=\"section-head\"><span class=\"section-label\">Active Incidents</span><div class=\"section-line\"></div></div><div class=\"outage-list\">\n<a class=\"outage-item outage-item--active\" href=\"https://www.cloudflarestatus.com/incidents/qknwl1v68721\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Cloudflare</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">Incorrect geo location for some Cloudflare WARP users</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://stspg.io/dtjq2t9z2y02\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Twilio</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">SMS Delivery Failures from a Subset of Twilio Long Codes to WOM Colombia</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://stspg.io/dkc6mdh8v0lc\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Elastic Cloud</span><span class=\"outage-impact impact-major\">MAJOR</span><span class=\"outage-name\">Azure Snapshot Corruption affecting certain Elasticsearch versions</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://stspg.io/l42xrw8rf59h\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Anthropic</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">Some users unable to sign in with Apple on the Claude iOS app</span></a>\n</div></div>\n<p class=\"outage-timestamp\">Last updated: 2026-12-20 18:55 UTC</p>",
+  "incidents_html": "<div class=\"outage-banner outage-banner--warn\"><span class=\"outage-banner__icon\">⚠</span> 5 active incidents</div>\n<div class=\"outage-section\"><div class=\"section-head\"><span class=\"section-label\">Active Incidents</span><div class=\"section-line\"></div></div><div class=\"outage-list\">\n<a class=\"outage-item outage-item--active\" href=\"https://www.cloudflarestatus.com/incidents/qknwl1v68721\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Cloudflare</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">Incorrect geo location for some Cloudflare WARP users</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://stspg.io/hpyv3rdptmv5\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Vercel</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">Elevated CDN request and function errors</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://stspg.io/frbzwytst7vp\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Twilio</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">SMS Delivery Receipt Delays from Twilio to Cogeno Canada</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://stspg.io/dkc6mdh8v0lc\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Elastic Cloud</span><span class=\"outage-impact impact-major\">MAJOR</span><span class=\"outage-name\">Azure Snapshot Corruption affecting certain Elasticsearch versions</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://stspg.io/l42xrw8rf59h\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Anthropic</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">Some users unable to sign in with Apple on the Claude iOS app</span></a>\n</div></div>\n<p class=\"outage-timestamp\">Last updated: 2026-12-20 22:12 UTC</p>",
   "community": []
 }
