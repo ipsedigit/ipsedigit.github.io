@@ -2662,3 +2662,4 @@ https://thenewstack.io/beyond-scanning-ai-vulnerabilities/
 https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html
 https://www.troyhunt.com/weekly-update-535/
 https://xeiaso.net/blog/2026/anubis-v2-hcl/
+https://simonwillison.net/2026/Dec/21/datasette-files/
