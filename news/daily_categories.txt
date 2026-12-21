@@ -1230,3 +1230,5 @@
 2026-12-19:security:vulnerability:breaking
 2026-12-20:security:security:breaking
 2026-12-20:security:security:breaking
+2026-12-21:ai:ai:breaking
+2026-12-21:security:malware:breaking

@@ -2658,3 +2658,5 @@ https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/
 https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/
 https://nullprogram.com/blog/2026/12/20/
 https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/
+https://thenewstack.io/beyond-scanning-ai-vulnerabilities/
+https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html
