@@ -2669,3 +2669,4 @@ https://seangoedecke.com/2026-wrapup/
 https://simonwillison.net/2026/Dec/21/claude-5-6/
 https://www.computerenhance.com/p/how-ai-watermarking-works
 https://simonwillison.net/2026/Dec/21/artificial-analysis/
+https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html
