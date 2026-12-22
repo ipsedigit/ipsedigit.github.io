@@ -2667,3 +2667,4 @@ https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/
 https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html
 https://seangoedecke.com/2026-wrapup/
 https://simonwillison.net/2026/Dec/21/claude-5-6/
+https://www.computerenhance.com/p/how-ai-watermarking-works
