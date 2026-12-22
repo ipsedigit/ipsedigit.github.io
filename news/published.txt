@@ -2663,3 +2663,5 @@ https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html
 https://www.troyhunt.com/weekly-update-535/
 https://xeiaso.net/blog/2026/anubis-v2-hcl/
 https://simonwillison.net/2026/Dec/21/datasette-files/
+https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/
+https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html
