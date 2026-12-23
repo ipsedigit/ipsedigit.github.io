@@ -2678,3 +2678,4 @@ https://simonwillison.net/2026/Dec/22/opentelemetry-traces/
 https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha/
 https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/
 https://simonwillison.net/2026/Dec/23/boris-cherny/
+https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/
