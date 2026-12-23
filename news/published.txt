@@ -2674,3 +2674,4 @@ https://thenewstack.io/openrouter-canary-tokens-zdr/
 https://vercel.com/changelog/vercel-ci-tasks-can-now-access-aws-google-cloud-and-azure-with-oidc
 https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/
 https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html
+https://simonwillison.net/2026/Dec/22/opentelemetry-traces/
