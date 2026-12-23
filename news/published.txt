@@ -2680,3 +2680,4 @@ https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-z
 https://simonwillison.net/2026/Dec/23/boris-cherny/
 https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/
 https://simonwillison.net/2026/Dec/22/datasette-export-database/
+https://simonwillison.net/2026/Dec/22/llm-anthropic/
