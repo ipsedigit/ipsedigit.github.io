@@ -1239,3 +1239,4 @@
 2026-12-23:cloud:gcp-azure:breaking
 2026-12-23:security:vulnerability:breaking
 2026-12-23:security:security:breaking
+2026-12-23:ai:ai:breaking
