@@ -1237,3 +1237,4 @@
 2026-12-22:security:security:breaking
 2026-12-23:ai:llm:breaking
 2026-12-23:cloud:gcp-azure:breaking
+2026-12-23:security:vulnerability:breaking
