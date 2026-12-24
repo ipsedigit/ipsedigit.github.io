@@ -2682,3 +2682,4 @@ https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-net
 https://simonwillison.net/2026/Dec/22/datasette-export-database/
 https://simonwillison.net/2026/Dec/22/llm-anthropic/
 https://simonwillison.net/2026/Dec/22/asgi-gzip/
+https://simonwillison.net/2026/Dec/23/datasette-edit/
