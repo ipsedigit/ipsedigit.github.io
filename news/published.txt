@@ -2683,3 +2683,5 @@ https://simonwillison.net/2026/Dec/22/datasette-export-database/
 https://simonwillison.net/2026/Dec/22/llm-anthropic/
 https://simonwillison.net/2026/Dec/22/asgi-gzip/
 https://simonwillison.net/2026/Dec/23/datasette-edit/
+https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/
+https://www.infoworld.com/article/4264871/pymilvus-release-hijacked-to-target-cloud-and-ai-developer-credentials-2.html
