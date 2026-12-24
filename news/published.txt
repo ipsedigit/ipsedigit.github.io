@@ -2688,3 +2688,4 @@ https://www.infoworld.com/article/4264871/pymilvus-release-hijacked-to-target-cl
 https://drewdevault.com/blog/Sneakernet-at-40c3/
 https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents
 https://blog.cryptographyengineering.com/2026/12/24/a-requiem-for-cryptography-research/
+https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html
