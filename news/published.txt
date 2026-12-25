@@ -2691,3 +2691,4 @@ https://blog.cryptographyengineering.com/2026/12/24/a-requiem-for-cryptography-r
 https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html
 https://simonwillison.net/2026/Dec/24/dbshare-town/
 https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html
+https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html
