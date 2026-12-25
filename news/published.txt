@@ -2694,3 +2694,4 @@ https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html
 https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html
 https://simonwillison.net/2026/Dec/25/building-datasette-plugins/
 https://simonwillison.net/2026/Dec/25/pelican-brass-band/
+https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html
