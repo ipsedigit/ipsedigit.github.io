@@ -2696,3 +2696,4 @@ https://simonwillison.net/2026/Dec/25/building-datasette-plugins/
 https://simonwillison.net/2026/Dec/25/pelican-brass-band/
 https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html
 https://dev.to/muhammad_rauf_94e46dca55a/scylla-cloud-breach-explained-why-deleted-ci-secrets-are-not-revoked-secrets-2bp0
+https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk
