@@ -2690,3 +2690,4 @@ https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agent
 https://blog.cryptographyengineering.com/2026/12/24/a-requiem-for-cryptography-research/
 https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html
 https://simonwillison.net/2026/Dec/24/dbshare-town/
+https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html
