@@ -1250,3 +1250,5 @@
 2026-12-25:security:vulnerability:breaking
 2026-12-25:ai:mlops:breaking
 2026-12-25:ai:ai:breaking
+2026-12-26:ai:ai:breaking
+2026-12-26:ai:ai-research:deep
