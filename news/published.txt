@@ -2708,3 +2708,4 @@ https://dev.to/dannwaneri/pretend-to-be-asleep-shut-your-real-eyes-before-mum-op
 https://simonwillison.net/2026/Dec/27/git-repos-static/
 https://simonwillison.net/2026/Dec/27/hn-51072289/
 https://dev.to/flowstackab/why-we-released-our-php-business-platform-under-agpl-30-and-how-the-single-tenant-edition-is-built-524k
+https://simonwillison.net/2026/Dec/27/endings-and-beginnings/
