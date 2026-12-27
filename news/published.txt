@@ -2704,3 +2704,4 @@ https://simonwillison.net/2026/Dec/25/datasette-sparklines/
 https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html
 https://seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/
 https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/
+https://dev.to/dannwaneri/pretend-to-be-asleep-shut-your-real-eyes-before-mum-opens-the-door-2k9c
