@@ -2701,3 +2701,4 @@ https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-
 https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html
 https://simonwillison.net/2026/Dec/26/sholto-douglas/
 https://simonwillison.net/2026/Dec/25/datasette-sparklines/
+https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html
