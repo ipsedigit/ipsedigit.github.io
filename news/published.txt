@@ -2709,3 +2709,4 @@ https://simonwillison.net/2026/Dec/27/git-repos-static/
 https://simonwillison.net/2026/Dec/27/hn-51072289/
 https://dev.to/flowstackab/why-we-released-our-php-business-platform-under-agpl-30-and-how-the-single-tenant-edition-is-built-524k
 https://simonwillison.net/2026/Dec/27/endings-and-beginnings/
+https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/
