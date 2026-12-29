@@ -2717,3 +2717,4 @@ https://dev.to/try_relia/cloudflare-error-1101-worker-threw-exception-how-to-fix
 https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html
 https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/
 https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/
+https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/
