@@ -2715,3 +2715,4 @@ https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html
 https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/
 https://dev.to/try_relia/cloudflare-error-1101-worker-threw-exception-how-to-fix-3964
 https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html
+https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/
