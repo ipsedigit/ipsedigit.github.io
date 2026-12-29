@@ -1261,3 +1261,4 @@
 2026-12-29:ai:llm:breaking
 2026-12-29:software-engineering:software-engineering:breaking
 2026-12-29:security:security:breaking
+2026-12-29:security:vulnerability:breaking
