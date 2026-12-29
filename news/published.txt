@@ -2712,3 +2712,4 @@ https://simonwillison.net/2026/Dec/27/endings-and-beginnings/
 https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/
 https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html
 https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html
+https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/
