@@ -2718,3 +2718,6 @@ https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html
 https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/
 https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/
 https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/
+https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html
+https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/
+https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/
