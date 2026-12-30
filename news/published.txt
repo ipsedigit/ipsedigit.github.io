@@ -2725,3 +2725,4 @@ https://simonwillison.net/2026/Dec/30/jarvis/
 https://dev.to/han_lan/why-single-player-pc-game-tools-trigger-false-positives-and-how-we-built-a-transparent-windows-3ea9
 https://simonwillison.net/2026/Dec/30/amos-wenger/
 http://www.brendangregg.com/blog//2026-12-29/performance-prompts.html
+https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech

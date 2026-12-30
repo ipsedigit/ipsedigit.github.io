@@ -1267,3 +1267,4 @@
 2026-12-30:software-engineering:performance:breaking
 2026-12-30:security:security:breaking
 2026-12-30:security:security:community
+2026-12-30:ai:ai:deep
