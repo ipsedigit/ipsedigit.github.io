@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T20:29:35.206425+00:00",
+  "generated_at": "2026-12-30T01:31:20.446683+00:00",
   "summary": {
     "total": 26,
     "operational": 20,
@@ -40,9 +40,9 @@
       "domain": "status.akamai.com",
       "category": "cdn",
       "status": "operational",
-      "description": "Issues with security configuration activations",
-      "incident_url": "https://stspg.io/7l51tcf7qcry",
-      "updated_at": "2026-12-29T09:55:28.452Z"
+      "description": "Guardicore Service Update",
+      "incident_url": "https://stspg.io/39tngsgcbblc",
+      "updated_at": "2026-12-20T14:16:26.596Z"
     },
     {
       "name": "Cloudflare",
@@ -159,7 +159,7 @@
       "status": "degraded",
       "description": "Some users seeing outdated information in Slack",
       "incident_url": "https://slack-status.com/2026-12/87c8bc26cc93e861",
-      "updated_at": "2026-12-29T08:43:19-08:00"
+      "updated_at": "2026-12-29T14:13:06-08:00"
     },
     {
       "name": "Zoom",
@@ -175,9 +175,9 @@
       "domain": "status.twilio.com",
       "category": "payments",
       "status": "degraded",
-      "description": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
-      "incident_url": "https://stspg.io/qjfn95slsc02",
-      "updated_at": "2026-12-29T12:14:03.477-08:00"
+      "description": "SMS Delivery Delays from Twilio to GTA United States",
+      "incident_url": "https://stspg.io/55thcwxnx562",
+      "updated_at": "2026-12-29T17:04:55.584-08:00"
     },
     {
       "name": "Elastic Cloud",
@@ -335,6 +335,6 @@
       "updated_at": ""
     }
   ],
-  "incidents_html": "<div class=\"outage-banner outage-banner--warn\"><span class=\"outage-banner__icon\">⚠</span> 4 active incidents</div>\n<div class=\"outage-section\"><div class=\"section-head\"><span class=\"section-label\">Active Incidents</span><div class=\"section-line\"></div></div><div class=\"outage-list\">\n<a class=\"outage-item outage-item--active\" href=\"https://www.cloudflarestatus.com/incidents/qknwl1v68721\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Cloudflare</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">Incorrect geo location for some Cloudflare WARP users</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://slack-status.com/2026-12/87c8bc26cc93e861\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Slack</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">Some users seeing outdated information in Slack</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://stspg.io/qjfn95slsc02\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Twilio</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">Voice Call Failures from Twilio Phone Numbers to Bulgaria</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://stspg.io/dkc6mdh8v0lc\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Elastic Cloud</span><span class=\"outage-impact impact-major\">MAJOR</span><span class=\"outage-name\">Azure Snapshot Corruption affecting certain Elasticsearch versions</span></a>\n</div></div>\n<p class=\"outage-timestamp\">Last updated: 2026-12-29 20:29 UTC</p>",
+  "incidents_html": "<div class=\"outage-banner outage-banner--warn\"><span class=\"outage-banner__icon\">⚠</span> 4 active incidents</div>\n<div class=\"outage-section\"><div class=\"section-head\"><span class=\"section-label\">Active Incidents</span><div class=\"section-line\"></div></div><div class=\"outage-list\">\n<a class=\"outage-item outage-item--active\" href=\"https://www.cloudflarestatus.com/incidents/qknwl1v68721\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Cloudflare</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">Incorrect geo location for some Cloudflare WARP users</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://slack-status.com/2026-12/87c8bc26cc93e861\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Slack</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">Some users seeing outdated information in Slack</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://stspg.io/55thcwxnx562\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Twilio</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">SMS Delivery Delays from Twilio to GTA United States</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://stspg.io/dkc6mdh8v0lc\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Elastic Cloud</span><span class=\"outage-impact impact-major\">MAJOR</span><span class=\"outage-name\">Azure Snapshot Corruption affecting certain Elasticsearch versions</span></a>\n</div></div>\n<p class=\"outage-timestamp\">Last updated: 2026-12-30 01:31 UTC</p>",
   "community": []
 }
