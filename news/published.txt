@@ -2726,3 +2726,4 @@ https://dev.to/han_lan/why-single-player-pc-game-tools-trigger-false-positives-a
 https://simonwillison.net/2026/Dec/30/amos-wenger/
 http://www.brendangregg.com/blog//2026-12-29/performance-prompts.html
 https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech
+https://simonwillison.net/2026/Dec/30/helen-toner/
