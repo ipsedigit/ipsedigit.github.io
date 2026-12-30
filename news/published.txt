@@ -2722,3 +2722,4 @@ https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html
 https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/
 https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/
 https://simonwillison.net/2026/Dec/30/jarvis/
+https://dev.to/han_lan/why-single-player-pc-game-tools-trigger-false-positives-and-how-we-built-a-transparent-windows-3ea9
