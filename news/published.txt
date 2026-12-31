@@ -2732,3 +2732,4 @@ https://dev.to/karleeov/wire-openrouter-ragflow-firecrawl-mineru-and-gflow-into-
 https://xeiaso.net/blog/2026/anubis-steam-deck/
 https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html
 https://nullprogram.com/blog/2026/12/31/
+https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html
