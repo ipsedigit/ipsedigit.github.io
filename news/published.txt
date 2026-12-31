@@ -2729,3 +2729,4 @@ https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech
 https://simonwillison.net/2026/Dec/30/helen-toner/
 https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html
 https://dev.to/karleeov/wire-openrouter-ragflow-firecrawl-mineru-and-gflow-into-azure-4kbj
+https://xeiaso.net/blog/2026/anubis-steam-deck/
