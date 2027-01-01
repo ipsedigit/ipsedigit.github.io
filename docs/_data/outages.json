@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-31T18:49:41.161680+00:00",
+  "generated_at": "2027-01-01T00:10:59.069642+00:00",
   "summary": {
     "total": 26,
-    "operational": 19,
-    "degraded": 4,
+    "operational": 21,
+    "degraded": 2,
     "outage": 1,
     "unknown": 2
   },
@@ -84,10 +84,10 @@
       "name": "Render",
       "domain": "status.render.com",
       "category": "devtools",
-      "status": "degraded",
-      "description": "PostgreSQL PITR backups temporarily disabled in all regions",
-      "incident_url": "https://stspg.io/rd527dm2bkd5",
-      "updated_at": "2026-12-31T18:45:23.039Z"
+      "status": "operational",
+      "description": "Postgres PITR restores and logical backups not working in all regions",
+      "incident_url": "https://stspg.io/3wzv3kcmq5lr",
+      "updated_at": "2026-12-31T19:37:11.716Z"
     },
     {
       "name": "Vercel",
@@ -174,10 +174,10 @@
       "name": "Twilio",
       "domain": "status.twilio.com",
       "category": "payments",
-      "status": "degraded",
+      "status": "operational",
       "description": "SMS Delivery Delays from Twilio to Lonestar Liberia",
       "incident_url": "https://stspg.io/6rrjqjm4d9ty",
-      "updated_at": "2026-12-31T10:37:10.133-08:00"
+      "updated_at": "2026-12-31T14:36:34.188-08:00"
     },
     {
       "name": "Elastic Cloud",
@@ -213,7 +213,7 @@
       "status": "degraded",
       "description": "Some purchases in the Claude iOS app failed or were delayed",
       "incident_url": "https://stspg.io/zl2sv0ql20c3",
-      "updated_at": "2026-12-31T18:21:26.341Z"
+      "updated_at": "2026-12-31T19:32:16.830Z"
     },
     {
       "name": "OpenAI",
@@ -335,6 +335,6 @@
       "updated_at": ""
     }
   ],
-  "incidents_html": "<div class=\"outage-banner outage-banner--warn\"><span class=\"outage-banner__icon\">⚠</span> 5 active incidents</div>\n<div class=\"outage-section\"><div class=\"section-head\"><span class=\"section-label\">Active Incidents</span><div class=\"section-line\"></div></div><div class=\"outage-list\">\n<a class=\"outage-item outage-item--active\" href=\"https://www.cloudflarestatus.com/incidents/qknwl1v68721\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Cloudflare</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">Incorrect geo location for some Cloudflare WARP users</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://stspg.io/rd527dm2bkd5\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Render</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">PostgreSQL PITR backups temporarily disabled in all regions</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://stspg.io/6rrjqjm4d9ty\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Twilio</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">SMS Delivery Delays from Twilio to Lonestar Liberia</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://stspg.io/w6dmrtc20hz7\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Elastic Cloud</span><span class=\"outage-impact impact-major\">MAJOR</span><span class=\"outage-name\">Connectivity disruption for AWS Bahrain (me-south-1)</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://stspg.io/zl2sv0ql20c3\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Anthropic</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">Some purchases in the Claude iOS app failed or were delayed</span></a>\n</div></div>\n<p class=\"outage-timestamp\">Last updated: 2026-12-31 18:49 UTC</p>",
+  "incidents_html": "<div class=\"outage-banner outage-banner--warn\"><span class=\"outage-banner__icon\">⚠</span> 3 active incidents</div>\n<div class=\"outage-section\"><div class=\"section-head\"><span class=\"section-label\">Active Incidents</span><div class=\"section-line\"></div></div><div class=\"outage-list\">\n<a class=\"outage-item outage-item--active\" href=\"https://www.cloudflarestatus.com/incidents/qknwl1v68721\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Cloudflare</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">Incorrect geo location for some Cloudflare WARP users</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://stspg.io/w6dmrtc20hz7\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Elastic Cloud</span><span class=\"outage-impact impact-major\">MAJOR</span><span class=\"outage-name\">Connectivity disruption for AWS Bahrain (me-south-1)</span></a>\n<a class=\"outage-item outage-item--active\" href=\"https://stspg.io/zl2sv0ql20c3\" target=\"_blank\" rel=\"noopener\"><span class=\"outage-dot outage-dot--active\"></span><span class=\"outage-service\">Anthropic</span><span class=\"outage-impact impact-minor\">MINOR</span><span class=\"outage-name\">Some purchases in the Claude iOS app failed or were delayed</span></a>\n</div></div>\n<p class=\"outage-timestamp\">Last updated: 2027-01-01 00:10 UTC</p>",
   "community": []
 }
