@@ -2742,3 +2742,4 @@ https://seangoedecke.com/moral-mazes/
 https://dev.to/dliting/nlang-0150-released-gpu-tensor-backends-and-the-linux-port-25pc
 https://simonwillison.net/2026/Dec/31/unkernel/
 https://drewdevault.com/blog/Thunderbolt-runtime/
+https://dev.to/iberiatools/why-we-built-a-75-kb-shadow-dom-onboarding-sdk-on-cloudflare-workers-no-299mo-saas-lock-in-4877
