@@ -2741,3 +2741,4 @@ https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html
 https://seangoedecke.com/moral-mazes/
 https://dev.to/dliting/nlang-0150-released-gpu-tensor-backends-and-the-linux-port-25pc
 https://simonwillison.net/2026/Dec/31/unkernel/
+https://drewdevault.com/blog/Thunderbolt-runtime/
