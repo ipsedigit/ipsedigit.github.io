@@ -2746,3 +2746,4 @@ https://dev.to/iberiatools/why-we-built-a-75-kb-shadow-dom-onboarding-sdk-on-clo
 https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/
 https://simonwillison.net/2026/Dec/31/grok-5-river-1/
 https://seangoedecke.com/reasons-to-be-optimistic/
+https://simonwillison.net/2027/Jan/1/2026-in-llms/
