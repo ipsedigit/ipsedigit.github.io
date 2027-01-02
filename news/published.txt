@@ -2748,3 +2748,4 @@ https://simonwillison.net/2026/Dec/31/grok-5-river-1/
 https://seangoedecke.com/reasons-to-be-optimistic/
 https://simonwillison.net/2027/Jan/1/2026-in-llms/
 https://simonwillison.net/2027/Jan/2/trivial/
+https://dev.to/jaevisbuildlog/daily-ai-news-chatgpt-code-leak-grok-5-manhattan-optimus-soccer-4j31
