@@ -2745,3 +2745,4 @@ https://drewdevault.com/blog/Thunderbolt-runtime/
 https://dev.to/iberiatools/why-we-built-a-75-kb-shadow-dom-onboarding-sdk-on-cloudflare-workers-no-299mo-saas-lock-in-4877
 https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/
 https://simonwillison.net/2026/Dec/31/grok-5-river-1/
+https://seangoedecke.com/reasons-to-be-optimistic/
